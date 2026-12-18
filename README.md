@@ -2,7 +2,8 @@
 
 # SHREE DURGA KESAVAN
 
-### AI / Machine Learning Engineer | Software Developer | Data Family
+### AI / Machine Learning Engineer | Software Developer | data Family
+
 
 **Building intelligent applications. Turning ideas into practical AI solutions.**
 
