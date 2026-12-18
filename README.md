@@ -1,182 +1,174 @@
 \<div align="center">
 
-# SHREE DURGA KESAVAN
+# Hi, I'm Shree Durga Kesavan 👋
 
-### AI / Machine Learning Engineer | Software Developer | data Family
+### AI & Machine Learning Engineer | Python Developer | Backend Developer
+
+🎓 Final-Year B.Tech Artificial Intelligence and Data Science Student
+📍 Sriram Engineering College | Class of 2027
+
+I enjoy building intelligent applications, developing machine learning solutions, and transforming ideas into practical technology.
 
 
-**Building intelligent applications. Turning ideas into practical AI solutions.**
+\
 
-\<a href="[https://github.com/brownie799](https://github.com/brownie799)">
-\<img src="[https://img.shields.io/badge/GitHub-brownie799-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-brownie799-181717?style=for-the-badge\&logo=github)" />
-\</a>
-\<a href="[https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6](https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-\</a>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:312e81,100:2563eb&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0:0f172a,50:312e81,100:2563eb\&height=3)" width="100%" />
+\<br>
+
+\<a href="assets/Shree_Durga_Kesavan_Resume.pdf">   \<img src="[https://img.shields.io/badge/Download_My_Resume-4285F4?style=for-the-badge&logo=adobeacrobatreader&logoColor=white](https://img.shields.io/badge/Download_My_Resume-4285F4?style=for-the-badge\&logo=adobeacrobatreader\&logoColor=white)" alt="Download Resume"> \</a>
 
 \</div>
 
-## 👩‍💻 About Me
+---
 
-Hello! I'm **Shree Durga Kesavan**, a final-year B.Tech student at **Sriram Engineering College**, passionate about Artificial Intelligence, Machine Learning, Generative AI, and Backend Development.
+## 🚀 About Me
 
-I enjoy transforming real-world problems into intelligent software solutions through machine learning models, AI-powered applications, APIs, and automation.
-
-My development approach focuses on combining technical knowledge, practical implementation, and continuous learning to build scalable and useful applications.
-
-- 🎓 Final-year B.Tech student.
-- 🤖 Interested in AI Engineering and Machine Learning.
-- 🧠 Exploring Generative AI, LLMs, RAG, and intelligent agents.
-- ⚙️ Building backend applications and AI-powered systems.
-- 🚀 Passionate about developing real-world technology solutions.
+- 🎓 Pursuing B.Tech in Artificial Intelligence and Data Science.
+- 💡 Interested in Artificial Intelligence, Machine Learning, Generative AI, and Backend Development.
+- 🧠 Experienced in developing ML models, AI-powered applications, and REST APIs.
+- 🔬 Published IEEE research papers in the field of cybersecurity and deep learning.
+- 🛠️ Enjoy working on real-world projects and solving practical problems.
+- 🌱 Continuously learning and exploring emerging AI technologies.
+- 🎯 Career goal: Build scalable, intelligent, and impactful technology solutions.
 
 ---
 
-## 🛠️ Technical Skills
+## 💻 Technical Skills
 
-### Programming & Database
+### Programming Languages
 
-\<p>
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)"/>
-\</p>
 
-### AI & Machine Learning
+\
 
-\<p>
-\<img src="[https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/RAG-0A9396?style=for-the-badge](https://img.shields.io/badge/RAG-0A9396?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge](https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge)"/>
-\</p>
 
-### Backend & Development Tools
+### AI / Machine Learning
 
-\<p>
-\<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/REST_API-005571?style=for-the-badge](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</p>
 
----
 
-## 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+\
 
-### 🛡️ ModelGuard AI
 
-**Machine Learning | MLOps**
+### Frameworks & Libraries
 
-A machine-learning project focused on structured model training, data preparation, and evaluation workflows.
 
-**Focus Areas**
 
-- Data preprocessing
-- Model training
-- Model evaluation
-- Machine learning workflows
 
-\<a href="[https://github.com/brownie799/ModelGuard-AI](https://github.com/brownie799/ModelGuard-AI)">
-\<img src="[https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
 
-\</td>
-\<td width="50%" valign="top">
+\
 
-### 🔧 WorkshopFlow
 
-**AI | FastAPI | Automation**
+### Tools & Technologies
 
-An intelligent workshop-management platform designed to digitize service operations across multiple service centres.
 
-**Key Features**
 
-- Digital job card management
-- Customer complaint classification
-- Service readiness estimation
-- Customer status updates
-- Management dashboard
 
-\<a href="[https://github.com/brownie799/WorkshopFlow](https://github.com/brownie799/WorkshopFlow)">
-\<img src="[https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
 
-\<a href="[https://workshopflow-1.onrender.com](https://workshopflow-1.onrender.com)">
-\<img src="[https://img.shields.io/badge/LIVE_DEMO-059669?style=for-the-badge](https://img.shields.io/badge/LIVE_DEMO-059669?style=for-the-badge)"/>
-\</a>
+\
 
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%" valign="top">
-
-### 📦 Bharat Logistics Predictor
-
-**Python | Machine Learning | FastAPI**
-
-A daily parcel-volume prediction system designed to estimate logistics demand using historical data and machine-learning techniques.
-
-**Key Components**
-
-- Data preprocessing
-- Feature engineering
-- Linear Regression pipeline
-- Prediction API
-- Model integration
-
-\<a href="[https://github.com/Internectual-teams/aiml-01-2026-11-16-daily-parcel-volume-predictor](https://github.com/Internectual-teams/aiml-01-2026-11-16-daily-parcel-volume-predictor)">
-\<img src="[https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🧠 AI Research Assistant
-
-**RAG | LangGraph | FastAPI | LLMs**
-
-An AI-powered research assistant designed to retrieve relevant information from documents and generate context-aware responses.
-
-**Technology Stack**
-
-- Retrieval-Augmented Generation
-- LangGraph
-- ChromaDB
-- Ollama
-- Llama 3.2
-- FastAPI
-- nomic-embed-text
-
-\</td>
-\</tr>
-\</table>
 
 ---
 
-## 💼 Professional Experience
+## 🌟 Featured Projects
+
+### 1. ModelGuard AI
+
+**Machine Learning | Model Monitoring | AI**
+
+An AI/ML-focused project designed around machine learning workflows and model reliability.
+
+- Developed a structured ML project workflow.
+- Worked on data preprocessing and model training.
+- Focused on improving model evaluation and monitoring practices.
+
+🔗 [View Repository](https://github.com/brownie799/ModelGuard-AI)
+
+### 2. WorkshopFlow
+
+**AI | Python | FastAPI | SQLite**
+
+An intelligent workshop management application designed to digitize service-centre operations.
+
+- Digital job-card management.
+- AI-based customer complaint classification.
+- Service workflow and repair-time estimation.
+- Customer status updates and dashboard.
+
+🌐 [Live Application](https://workshopflow-1.onrender.com)
+🔗 [View Repository](https://github.com/brownie799/WorkshopFlow)
+
+### 3. Bharat Logistics – Daily Parcel Volume Predictor
+
+**Machine Learning | Python | FastAPI | Streamlit**
+
+A machine learning solution for predicting daily parcel volumes in logistics operations.
+
+- Developed a Linear Regression prediction pipeline.
+- Applied OneHotEncoder for categorical hub information.
+- Integrated model predictions through a FastAPI endpoint.
+- Worked on prediction API and project integration.
+
+🔗 [View Repository](https://github.com/Internectual-teams/aiml-01-2026-11-16-daily-parcel-volume-predictor)
+
+### 4. AI Research Assistant
+
+**RAG | LangGraph | ChromaDB | FastAPI | Ollama**
+
+An AI-powered research assistant designed to retrieve relevant information and generate context-aware responses.
+
+- Retrieval-Augmented Generation (RAG) architecture.
+- LangGraph-based workflow orchestration.
+- ChromaDB for vector storage and retrieval.
+- Local LLM integration using Ollama and Llama 3.2.
+
+---
+
+## 🔬 Research Publications
+
+### 1. Hybrid Deep Learning-Based Intrusion Detection System
+
+**IEEE RAEEUCCI 2025**
+
+- Research on a hybrid deep learning architecture for intrusion detection.
+- Combined Autoencoder, Capsule Networks, and Transformer Encoder.
+- Evaluated using Precision, Recall, F1-score, and ROC-AUC.
+
+### 2. Multi-Model Cybersecurity Threat Detection
+
+**IEEE ICMSCI 2026**
+
+- Research focused on cybersecurity threat detection.
+- Explored CNN, Capsule Network, and Transformer-based architectures.
+- Investigated detection of zero-day attacks and Advanced Persistent Threats.
+- Achieved approximately 98% accuracy on the NSL-KDD dataset.
+
+---
+
+## 💼 Internship Experience
 
 ### Project Intern – AI Team
 
-**Rudhra Info Solutions**
+**Rudhra Info Solutions | July 2026 – August 2026**
 
-📅 July 27, 2026 – August 27, 2026
+**Project:** Migrate Now – Transformation Workflow
 
-**Project: Migrate Now – Transformation Workflow**
+- Contributed to an AI-team transformation workflow project.
+- Participated in technical discussions and project presentations.
+- Collaborated with team members to understand and approach technical challenges.
+- Strengthened technical communication, teamwork, and problem-solving skills.
 
-- Worked as part of the AI team on a transformation workflow project.
-- Participated in technical discussions, presentations, and project-related activities.
-- Collaborated with team members to understand project requirements and technical challenges.
-- Strengthened teamwork, communication, technical discussion, and presentation skills.
+---
+
+## 🏆 Certifications & Workshops
+
+- Deloitte Australia – Data Analytics Job Simulation (Forage)
+- Robotics Workshop – IIT Madras
+- Strategic Communications & Strategic Planning – Cranes Varsity
+- Ethical Hacking Workshop – Nikistian Media
+- Python Programming – Sudharsanam IT Academy (A+ Grade)
+- Python Workshop – AI Academia
+- IoT Workshop – Sriram Engineering College
+- IEEE ICT Mega Quiz
 
 ---
 
@@ -184,11 +176,11 @@ An AI-powered research assistant designed to retrieve relevant information from 
 
 \<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=brownie799&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=brownie799\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=brownie799&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=brownie799\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
 
 \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=brownie799&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=brownie799\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-\<br/>
+\<br>
 
 \<img src="[https://streak-stats.demolab.com?user=brownie799&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=brownie799\&theme=tokyonight\&hide_border=true)" />
 
@@ -196,33 +188,28 @@ An AI-powered research assistant designed to retrieve relevant information from 
 
 ---
 
-## 🎯 Current Interests
+## 📈 Contribution Activity
 
-- Advanced Machine Learning and Model Optimization
-- Generative AI and Large Language Models
-- Retrieval-Augmented Generation (RAG)
-- AI Agents and Workflow Automation
-- Backend Engineering and API Development
-- MLOps and Production-oriented AI Systems
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=brownie799&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=brownie799\&theme=tokyo-night\&hide_border=true)" width="100%" />
+
+\</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, AI enthusiasts, recruiters, and professionals working on innovative technology.
+I'm interested in connecting with professionals, developers, researchers, and organizations working on AI, Machine Learning, and software development.
 
 \<div align="center">
 
-\<a href="[https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6](https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6)"> \<img src="[https://img.shields.io/badge/LinkedIn-Shree%20Durga%20Kesavan-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Shree%20Durga%20Kesavan-0A66C2?style=for-the-badge\&logo=linkedin)"/> \</a>
 
-\<a href="[https://github.com/brownie799](https://github.com/brownie799)"> \<img src="[https://img.shields.io/badge/GitHub-brownie799-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-brownie799-181717?style=for-the-badge\&logo=github)"/> \</a>
 
-\<br/>\<br/>
 
-### 💡 Learn. Build. Innovate. Repeat.
 
-*Thank you for visiting my GitHub profile!*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,12,20\&height=110\&section=footer)" width="100%"/>
+
+### "Building intelligent solutions, one project at a time." 🚀
 
 \</div>
