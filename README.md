@@ -1,383 +1,223 @@
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090B,50:172554,100:312E81&text=SHREE%20DURGA%20KESAVAN&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20BACKEND%20DEVELOPER%20%7C%20ML%20ENGINEER&descSize=13&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=220\&color=0:09090B,50:172554,100:312E81\&text=SHREE%20DURGA%20KESAVAN\&fontSize=38\&fontColor=FFFFFF\&fontAlignY=38\&desc=AI%20ENGINEER%20%7C%20BACKEND%20DEVELOPER%20%7C%20ML%20ENGINEER\&descSize=13\&descAlignY=58\&animation=fadeIn)" width="100%"/>
+# SHREE DURGA KESAVAN
 
-\<br/>
+### AI / Machine Learning Engineer | Software Developer | Data family 
 
-\<a href="[https://github.com/brownie799](https://github.com/brownie799)">
-\<img src="[https://img.shields.io/badge/GitHub-brownie799-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-brownie799-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6](https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>
-\</a>
+**Building intelligent applications. Turning ideas into practical AI solutions.**
 
-\<br/>\<br/>
+<a href="https://github.com/brownie799">
+<img src="https://img.shields.io/badge/GitHub-brownie799-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=750&lines=Building+Intelligent+Software+Systems;Engineering+AI-Powered+Applications;Exploring+Generative+AI+%26+Agentic+Systems;Turning+Ideas+Into+Real-World+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=60A5FA\&center=true\&vCenter=true\&width=750\&lines=Building+Intelligent+Software+Systems;Engineering+AI-Powered+Applications;Exploring+Generative+AI+%26+Agentic+Systems;Turning+Ideas+Into+Real-World+Solutions)" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:312e81,100:2563eb&height=3" width="100%" />
 
-\<br/>
+</div>
 
-**Engineering intelligent solutions through AI, data, and software.**
+## 👩‍💻 About Me
 
-\</div>
+Hello! I'm **Shree Durga Kesavan**, a final-year B.Tech student at **Sriram Engineering College**, passionate about Artificial Intelligence, Machine Learning, Generative AI, and Backend Development.
 
----
+I enjoy transforming real-world problems into intelligent software solutions through machine learning models, AI-powered applications, APIs, and automation.
 
-# 👋 Introduction
+My development approach focuses on combining technical knowledge, practical implementation, and continuous learning to build scalable and useful applications.
 
-Hello! I'm **Shree Durga Kesavan**, a final-year B.Tech student at **Sriram Engineering College**, passionate about building intelligent applications and solving practical problems through technology.
-
-My technical interests revolve around Artificial Intelligence, Machine Learning, Generative AI, Backend Engineering, and Data Science.
-
-I enjoy working across the development lifecycle — from understanding a problem and designing a solution to developing models, integrating APIs, building application interfaces, and deploying working applications.
-
-I believe that successful engineering is not just about writing code. It is about understanding problems, designing reliable systems, and delivering solutions that create measurable value.
-
-### What I Bring to Engineering
-
-- **AI & Machine Learning:** Developing predictive systems and exploring intelligent automation.
-- **Generative AI:** Exploring LLM applications, RAG architectures, and AI-powered assistants.
-- **Backend Engineering:** Designing APIs, implementing business logic, and connecting application components.
-- **Data Engineering & Analytics:** Working with structured data, preprocessing, and analytical workflows.
-- **Application Development:** Building functional, user-friendly applications with modern technologies.
-- **Problem Solving:** Converting technical concepts into practical implementations.
+- 🎓 Final-year B.Tech student.
+- 🤖 Interested in AI Engineering and Machine Learning.
+- 🧠 Exploring Generative AI, LLMs, RAG, and intelligent agents.
+- ⚙️ Building backend applications and AI-powered systems.
+- 🚀 Passionate about developing real-world technology solutions.
 
 ---
 
-# 🎯 Professional Focus
+## 🛠️ Technical Skills
 
-| Domain                  | Areas of Interest                                 |
-| ----------------------- | ------------------------------------------------- |
-| Artificial Intelligence | Intelligent systems, AI applications              |
-| Machine Learning        | Predictive modelling, model evaluation            |
-| Generative AI           | LLMs, RAG, AI assistants                          |
-| Agentic AI              | Tool-based agents, workflow automation            |
-| Backend Engineering     | FastAPI, REST APIs, application architecture      |
-| Data Science            | Data analysis, feature engineering, visualization |
-| MLOps                   | Model lifecycle, experimentation, deployment      |
+### Programming & Database
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+</p>
+
+### AI & Machine Learning
+<p>
+<img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-0A9396?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge"/>
+</p>
+
+### Backend & Development Tools
+<p>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
 
 ---
 
-# ⚙️ Technical Arsenal
+## 🚀 Featured Projects
 
-### Programming Languages
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,js,sql&theme=dark](https://skillicons.dev/icons?i=python,js,sql\&theme=dark)"/>
-\</p>
+### 🛡️ ModelGuard AI
 
-### AI / Machine Learning / Data Science
+**Machine Learning | MLOps**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow&theme=dark](https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow\&theme=dark)"/>
-\</p>
+A machine-learning project focused on structured model training, data preparation, and evaluation workflows.
 
-- Machine Learning
-- Deep Learning fundamentals
-- Data Preprocessing
-- Feature Engineering
-- Model Training & Evaluation
-- Predictive Analytics
-- Pandas and NumPy
-- Responsible AI and Model Fairness
+**Focus Areas**
+- Data preprocessing
+- Model training
+- Model evaluation
+- Machine learning workflows
 
-### Generative AI & Intelligent Systems
+<a href="https://github.com/brownie799/ModelGuard-AI">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=langchain&theme=dark](https://skillicons.dev/icons?i=langchain\&theme=dark)"/>
-\</p>
+</td>
+<td width="50%" valign="top">
 
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- LangChain
+### 🔧 WorkshopFlow
+
+**AI | FastAPI | Automation**
+
+An intelligent workshop-management platform designed to digitize service operations across multiple service centres.
+
+**Key Features**
+- Digital job card management
+- Customer complaint classification
+- Service readiness estimation
+- Customer status updates
+- Management dashboard
+
+<a href="https://github.com/brownie799/WorkshopFlow">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://workshopflow-1.onrender.com">
+<img src="https://img.shields.io/badge/LIVE_DEMO-059669?style=for-the-badge"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 📦 Bharat Logistics Predictor
+
+**Python | Machine Learning | FastAPI**
+
+A daily parcel-volume prediction system designed to estimate logistics demand using historical data and machine-learning techniques.
+
+**Key Components**
+- Data preprocessing
+- Feature engineering
+- Linear Regression pipeline
+- Prediction API
+- Model integration
+
+<a href="https://github.com/Internectual-teams/aiml-01-2026-11-16-daily-parcel-volume-predictor">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🧠 AI Research Assistant
+
+**RAG | LangGraph | FastAPI | LLMs**
+
+An AI-powered research assistant designed to retrieve relevant information from documents and generate context-aware responses.
+
+**Technology Stack**
+- Retrieval-Augmented Generation
 - LangGraph
 - ChromaDB
 - Ollama
-- Prompt Engineering
-- AI Agent Workflows
-- Context-Aware AI Applications
-
-### Backend & API Engineering
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=fastapi,flask,nodejs&theme=dark](https://skillicons.dev/icons?i=fastapi,flask,nodejs\&theme=dark)"/>
-\</p>
-
-- Python Backend Development
+- Llama 3.2
 - FastAPI
-- RESTful API Development
-- Request/Response Handling
-- Database Integration
-- Backend Application Architecture
+- nomic-embed-text
 
-### Databases
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite\&theme=dark)"/>
-\</p>
-
-- SQL
-- SQLite
-- PostgreSQL
-- MongoDB
-- Database Design Fundamentals
-
-### Frontend & Application Development
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,streamlit&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,streamlit\&theme=dark)"/>
-\</p>
-
-### Development & Deployment Tools
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,linux,render&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,docker,linux,render\&theme=dark)"/>
-\</p>
-
-- Git & GitHub
-- Visual Studio Code
-- Docker fundamentals
-- Render
-- Application Deployment
-- Version Control
-- Technical Documentation
+</td>
+</tr>
+</table>
 
 ---
 
-# 🚀 Featured Engineering Projects
-
-My projects focus on applying AI, Machine Learning, and software engineering to practical use cases.
-
-## 01. ModelGuard AI
-
-**Machine Learning | MLOps | Responsible AI | Model Evaluation**
-
-An ML engineering project designed around structured machine learning workflows, model evaluation, bias auditing, and responsible AI monitoring.
-
-**Core Technologies**
-
-`Python` `Scikit-learn` `FastAPI` `Streamlit` `Fairlearn`
-
-**Engineering Focus**
-
-- Machine learning workflow development.
-- Model training and evaluation.
-- Bias and fairness auditing.
-- Model monitoring concepts.
-- Interactive application development.
-
-**Repository:** [ModelGuard AI](https://github.com/brownie799/ModelGuard-AI)
-
----
-
-## 02. WorkshopFlow – Intelligent Workshop Management
-
-**Backend Engineering | Automation | Business Workflow Management**
-
-A digital workshop management platform designed for multi-brand two-wheeler service centres.
-
-The system focuses on simplifying service operations through digital job cards, complaint categorization, service tracking, and automated workflow management.
-
-**Core Technologies**
-
-`Python` `FastAPI` `SQLite` `SQLAlchemy` `HTML` `CSS` `JavaScript`
-
-**Key Features**
-
-- Digital job card management.
-- Customer and administrator workflows.
-- Vehicle complaint categorization.
-- Service status tracking.
-- Estimated service completion times.
-- Backend API integration.
-- Rule-based complaint classification.
-
-**Live Application:** [WorkshopFlow](https://workshopflow-1.onrender.com)
-
-**Source Code:** [GitHub Repository](https://github.com/brownie799/WorkshopFlow)
-
----
-
-## 03. Bharat Logistics – Daily Parcel Volume Predictor
-
-**Machine Learning | Predictive Analytics | API Development**
-
-A machine learning application designed to predict daily parcel volumes using historical and operational features.
-
-The project explores how predictive modelling can support logistics planning and operational decision-making.
-
-**Core Technologies**
-
-`Python` `Scikit-learn` `Pandas` `Linear Regression` `FastAPI` `Streamlit`
-
-**Engineering Focus**
-
-- Data preprocessing.
-- Feature engineering.
-- Categorical encoding.
-- Predictive model development.
-- API-based model inference.
-- Prediction dashboard integration.
-
-**Repository:** [Bharat Logistics Predictor](https://github.com/Internectual-teams/aiml-01-2026-11-16-daily-parcel-volume-predictor)
-
----
-
-## 04. AI Research Assistant
-
-**Generative AI | RAG | LLM Integration | Intelligent Retrieval**
-
-An AI-powered research assistant designed to retrieve information from documents and generate context-aware responses.
-
-**Technology Stack**
-
-`Python` `FastAPI` `LangGraph` `ChromaDB` `Ollama` `Llama 3.2` `Nomic Embeddings`
-
-**Technical Focus**
-
-- Document-based information retrieval.
-- Vector database integration.
-- Context-aware response generation.
-- Retrieval-Augmented Generation.
-- Local LLM integration.
-- AI workflow orchestration.
-
----
-
-## 05. AUTOVAL – Vehicle Intelligence
-
-**Data Science | Machine Learning | Interactive Analytics**
-
-A vehicle intelligence application focused on automotive market analysis and price prediction.
-
-**Technology Stack**
-
-`Python` `Pandas` `Scikit-learn` `Streamlit`
-
-**Application Modules**
-
-- Market Overview.
-- Vehicle Explorer.
-- Price Analysis.
-- Model Performance.
-- Price Estimator.
-
----
-
-# 💼 Professional Experience
+## 💼 Professional Experience
 
 ### Project Intern – AI Team
-
 **Rudhra Info Solutions**
 
-**Project:** Migrate Now – Transformation Workflow
+📅 July 27, 2026 – August 27, 2026
 
-**Experience Highlights**
+**Project: Migrate Now – Transformation Workflow**
 
-- Participated in an AI-team project focused on transformation workflows.
-- Collaborated with team members during technical discussions and project activities.
-- Contributed to project-related presentations and collaborative problem-solving.
-- Developed professional communication, teamwork, and technical collaboration skills.
-- Gained exposure to structured project execution and team-based development.
-
----
-
-# 🎓 Education
-
-**Bachelor of Technology (B.Tech)**
-
-Sriram Engineering College
-
-Final-Year Undergraduate
-
-Areas of Technical Interest:
-
-- Artificial Intelligence
-- Machine Learning
-- Backend Development
-- Data Science
-- Software Engineering
+- Worked as part of the AI team on a transformation workflow project.
+- Participated in technical discussions, presentations, and project-related activities.
+- Collaborated with team members to understand project requirements and technical challenges.
+- Strengthened teamwork, communication, technical discussion, and presentation skills.
 
 ---
 
-# 🔬 Research & Technical Exploration
+## 📊 GitHub Statistics
 
-I am interested in exploring research-oriented engineering problems, particularly in:
+<div align="center">
 
-- Machine Learning Optimization.
-- Responsible AI and Model Fairness.
-- Intelligent Information Retrieval.
-- Generative AI Applications.
-- Natural Language Processing.
-- AI-Driven Automation.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=brownie799&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-My goal is to bridge the gap between theoretical research and practical engineering implementations.
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brownie799&layout=compact&theme=tokyonight&hide_border=true" />
 
----
+<br/>
 
-# 📈 GitHub Analytics
+<img src="https://streak-stats.demolab.com?user=brownie799&theme=tokyonight&hide_border=true" />
 
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=brownie799&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=brownie799\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=brownie799&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=brownie799\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)"/>
-
-\<br/>\<br/>
-
-\<img width="95%" src="[https://streak-stats.demolab.com?user=brownie799&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=brownie799\&theme=tokyonight\&hide_border=true)"/>
-
-\</div>
+</div>
 
 ---
 
-# 🧭 Current Learning & Development
+## 🎯 Current Interests
 
-I continuously explore technologies that help me build more reliable, scalable, and intelligent applications.
-
-| Area                 | Current Direction                      |
-| -------------------- | -------------------------------------- |
-| Generative AI        | Advanced RAG and LLM applications      |
-| Agentic AI           | Multi-agent workflows                  |
-| Machine Learning     | Model optimization and evaluation      |
-| Backend              | Scalable API architecture              |
-| MLOps                | Model lifecycle and deployment         |
-| Cloud Engineering    | Containerization and CI/CD             |
-| Software Engineering | Clean architecture and maintainability |
+- Advanced Machine Learning and Model Optimization
+- Generative AI and Large Language Models
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Workflow Automation
+- Backend Engineering and API Development
+- MLOps and Production-oriented AI Systems
 
 ---
 
-# 🌱 Engineering Philosophy
+## 🤝 Let's Connect
 
-> Don't just build applications. Build solutions that solve meaningful problems.
+I'm always interested in connecting with developers, AI enthusiasts, recruiters, and professionals working on innovative technology.
 
-I value:
+<div align="center">
 
-- Continuous learning over temporary expertise.
-- Practical implementation over theoretical knowledge alone.
-- Clean and maintainable code.
-- Collaboration and knowledge sharing.
-- Responsible and reliable AI development.
-- Consistent improvement through experimentation.
+<a href="https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6">
+<img src="https://img.shields.io/badge/LinkedIn-Shree%20Durga%20Kesavan-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
----
+<a href="https://github.com/brownie799">
+<img src="https://img.shields.io/badge/GitHub-brownie799-181717?style=for-the-badge&logo=github"/>
+</a>
 
-# 🤝 Let's Connect
+<br/><br/>
 
-I'm interested in connecting with engineers, developers, researchers, and technology enthusiasts working in AI, Machine Learning, Backend Engineering, and Generative AI.
+### 💡 Learn. Build. Innovate. Repeat.
 
-Whether it's collaborating on an interesting project, discussing emerging technologies, or exploring engineering opportunities, I'd be happy to connect.
+*Thank you for visiting my GitHub profile!*
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=110&section=footer" width="100%"/>
 
-\<a href="[https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6](https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6)"> \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-0A66C2?style=for-the-badge&logo=linkedin"/> \</a>
-
-\<a href="[https://github.com/brownie799](https://github.com/brownie799)"> \<img src="[https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge\&logo=github)"/> \</a>
-
-\<br/>\<br/>
-
-**BUILD • EXPERIMENT • ENGINEER • INNOVATE**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:172554,100:09090B&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:312E81,50:172554,100:09090B\&height=120\&section=footer)"/>
-
-\</div>
+</div>
