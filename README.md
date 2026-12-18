@@ -1,82 +1,71 @@
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,50:312E81,100:2563EB&height=220&section=header&text=SHREE%20DURGA%20KESAVAN&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20DATA%20SCIENCE&descSize=16&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:090E1A,50:312E81,100:2563EB\&height=220\&section=header\&text=SHREE%20DURGA%20KESAVAN\&fontSize=38\&fontColor=FFFFFF\&fontAlignY=38\&desc=AI%20%7C%20MACHINE%20LEARNING%20%7C%20DATA%20SCIENCE\&descSize=16\&descAlignY=58\&animation=fadeIn)" width="100%"/>
+# SHREE DURGA KESAVAN
 
-### Building Intelligent Systems. Creating Real-World Impact.
+### AI / Machine Learning Engineer | Software Developer | Data Family
 
-\<br/>
+**Building intelligent applications. Turning ideas into practical AI solutions.**
 
-\<a href="[https://github.com/brownie799/brownie799/raw/refs/heads/main/assets/Shree_Durga_Kesavan_Resume.pdf](https://github.com/brownie799/brownie799/raw/refs/heads/main/assets/Shree_Durga_Kesavan_Resume.pdf)">
-\<img src="[https://img.shields.io/badge/⬇%20DOWNLOAD%20MY%20RESUME-7C3AED?style=for-the-badge&logo=adobeacrobatreader&logoColor=white](https://img.shields.io/badge/⬇%20DOWNLOAD%20MY%20RESUME-7C3AED?style=for-the-badge\&logo=adobeacrobatreader\&logoColor=white)" />
+\<a href="[https://github.com/brownie799](https://github.com/brownie799)">
+\<img src="[https://img.shields.io/badge/GitHub-brownie799-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-brownie799-181717?style=for-the-badge\&logo=github)" />
 \</a>
 \<a href="[https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6](https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\<a href="mailto\:sridurgakesavan79\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
 \</a>
 
-\<br/>\<br/>
-
-
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:312e81,100:2563eb&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0:0f172a,50:312e81,100:2563eb\&height=3)" width="100%" />
 
 \</div>
 
----
+## 👩‍💻 About Me
 
-## ✦ About Me
+Hello! I'm **Shree Durga Kesavan**, a final-year B.Tech student at **Sriram Engineering College**, passionate about Artificial Intelligence, Machine Learning, Generative AI, and Backend Development.
 
-I'm **Shree Durga Kesavan**, an Artificial Intelligence and Data Science undergraduate at **Sriram Engineering College**, graduating in 2027.
+I enjoy transforming real-world problems into intelligent software solutions through machine learning models, AI-powered applications, APIs, and automation.
 
-I am passionate about building intelligent applications, developing machine learning models, and transforming complex data into practical solutions.
+My development approach focuses on combining technical knowledge, practical implementation, and continuous learning to build scalable and useful applications.
 
-My interests span across AI engineering, deep learning, cybersecurity, Generative AI, and backend development.
-
-- 🎓 B.Tech – Artificial Intelligence and Data Science
-- 📊 CGPA: **8.59 / 10**
-- 🔬 Published **2 IEEE research papers**
-- 🤖 Interested in AI Engineering, ML, Deep Learning and LLM applications
-- ⚡ Focused on practical implementation and production-oriented projects
+- 🎓 Final-year B.Tech student.
+- 🤖 Interested in AI Engineering and Machine Learning.
+- 🧠 Exploring Generative AI, LLMs, RAG, and intelligent agents.
+- ⚙️ Building backend applications and AI-powered systems.
+- 🚀 Passionate about developing real-world technology solutions.
 
 ---
 
-## ✦ Technical Arsenal
+## 🛠️ Technical Skills
 
-\<div align="center">
+### Programming & Database
 
-### Programming Languages
+\<p>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)"/>
+\</p>
 
-\<img src="[https://skillicons.dev/icons?i=python,cpp,mysql](https://skillicons.dev/icons?i=python,cpp,mysql)" />
+### AI & Machine Learning
 
-### AI / Machine Learning / Data Science
+\<p>
+\<img src="[https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/RAG-0A9396?style=for-the-badge](https://img.shields.io/badge/RAG-0A9396?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge](https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge)"/>
+\</p>
 
-\<img src="[https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Deep%20Learning-4338CA?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-4338CA?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/NLP-0891B2?style=for-the-badge](https://img.shields.io/badge/NLP-0891B2?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Computer%20Vision-0F766E?style=for-the-badge](https://img.shields.io/badge/Computer%20Vision-0F766E?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Generative%20AI-9333EA?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-9333EA?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge](https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge)"/>
+### Backend & Development Tools
 
-### Frameworks & Libraries
-
-\<img src="[https://skillicons.dev/icons?i=tensorflow,opencv,fastapi,git,github,linux](https://skillicons.dev/icons?i=tensorflow,opencv,fastapi,git,github,linux)" />
-
-\<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white](https://img.shields.io/badge/Keras-D00000?style=for-the-badge\&logo=keras\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-
-### Data & Analytics
-
-\<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
-
-\</div>
+\<p>
+\<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/REST_API-005571?style=for-the-badge](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</p>
 
 ---
 
-## ✦ Featured Projects
+## 🚀 Featured Projects
 
 \<table>
 \<tr>
@@ -84,19 +73,19 @@ My interests span across AI engineering, deep learning, cybersecurity, Generativ
 
 ### 🛡️ ModelGuard AI
 
-**ML Engineering | MLOps**
+**Machine Learning | MLOps**
 
-A machine-learning project focused on structured data preparation, model training, evaluation, and ML workflow development.
+A machine-learning project focused on structured model training, data preparation, and evaluation workflows.
 
-**Highlights**
+**Focus Areas**
 
-- Data preprocessing pipeline
-- Model training workflow
+- Data preprocessing
+- Model training
 - Model evaluation
-- Structured ML project architecture
+- Machine learning workflows
 
 \<a href="[https://github.com/brownie799/ModelGuard-AI](https://github.com/brownie799/ModelGuard-AI)">
-\<img src="[https://img.shields.io/badge/EXPLORE_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_PROJECT-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/>
 \</a>
 
 \</td>
@@ -104,11 +93,11 @@ A machine-learning project focused on structured data preparation, model trainin
 
 ### 🔧 WorkshopFlow
 
-**AI | FastAPI | Workflow Automation**
+**AI | FastAPI | Automation**
 
 An intelligent workshop-management platform designed to digitize service operations across multiple service centres.
 
-**Highlights**
+**Key Features**
 
 - Digital job card management
 - Customer complaint classification
@@ -117,7 +106,7 @@ An intelligent workshop-management platform designed to digitize service operati
 - Management dashboard
 
 \<a href="[https://github.com/brownie799/WorkshopFlow](https://github.com/brownie799/WorkshopFlow)">
-\<img src="[https://img.shields.io/badge/SOURCE_CODE-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/SOURCE_CODE-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/>
 \</a>
 
 \<a href="[https://workshopflow-1.onrender.com](https://workshopflow-1.onrender.com)">
@@ -132,20 +121,20 @@ An intelligent workshop-management platform designed to digitize service operati
 
 ### 📦 Bharat Logistics Predictor
 
-**Machine Learning | Python | FastAPI**
+**Python | Machine Learning | FastAPI**
 
-A daily parcel-volume prediction system developed to estimate logistics demand using historical data.
+A daily parcel-volume prediction system designed to estimate logistics demand using historical data and machine-learning techniques.
 
-**Highlights**
+**Key Components**
 
 - Data preprocessing
 - Feature engineering
-- OneHotEncoder
-- Linear Regression
-- FastAPI prediction endpoint
+- Linear Regression pipeline
+- Prediction API
+- Model integration
 
 \<a href="[https://github.com/Internectual-teams/aiml-01-2026-11-16-daily-parcel-volume-predictor](https://github.com/Internectual-teams/aiml-01-2026-11-16-daily-parcel-volume-predictor)">
-\<img src="[https://img.shields.io/badge/EXPLORE_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_PROJECT-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_PROJECT-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/>
 \</a>
 
 \</td>
@@ -153,9 +142,9 @@ A daily parcel-volume prediction system developed to estimate logistics demand u
 
 ### 🧠 AI Research Assistant
 
-**RAG | LangGraph | LLMs**
+**RAG | LangGraph | FastAPI | LLMs**
 
-An AI-powered research assistant designed to retrieve relevant document information and generate context-aware responses.
+An AI-powered research assistant designed to retrieve relevant information from documents and generate context-aware responses.
 
 **Technology Stack**
 
@@ -173,103 +162,66 @@ An AI-powered research assistant designed to retrieve relevant document informat
 
 ---
 
-## ✦ Research & Publications
+## 💼 Professional Experience
 
-My research interests include intelligent cybersecurity systems, deep learning architectures, and network intrusion detection.
-
-### 01. Hybrid Deep Learning-Based Intrusion Detection System
-
-**IEEE RAEEUCCI 2025**
-
-- Designed a hybrid intrusion detection architecture combining Autoencoder, Capsule Networks, and Transformer Encoder.
-- Focused on network anomaly detection.
-- Evaluated using ROC-AUC, Precision, Recall, and F1-Score.
-
-### 02. Multi-Model Cybersecurity Threat Detection
-
-**IEEE ICMSCI 2026**
-
-- Developed a CNN + Capsule Network + Transformer framework.
-- Focused on detecting zero-day attacks and Advanced Persistent Threats.
-- Reported approximately 98% accuracy on the NSL-KDD dataset.
-
----
-
-## ✦ Professional Experience
-
-### Project Intern — AI Team
+### Project Intern – AI Team
 
 **Rudhra Info Solutions**
 
-📅 July 2026 – August 2026
+📅 July 27, 2026 – August 27, 2026
 
 **Project: Migrate Now – Transformation Workflow**
 
-- Contributed to an AI-team transformation workflow project.
-- Participated in technical discussions and project presentations.
-- Collaborated with team members on project-related technical activities.
-- Gained practical exposure to teamwork, technical communication, and project workflows.
+- Worked as part of the AI team on a transformation workflow project.
+- Participated in technical discussions, presentations, and project-related activities.
+- Collaborated with team members to understand project requirements and technical challenges.
+- Strengthened teamwork, communication, technical discussion, and presentation skills.
 
 ---
 
-## ✦ GitHub Analytics
+## 📊 GitHub Statistics
 
 \<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=brownie799&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=brownie799\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=brownie799&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=brownie799\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=brownie799&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=brownie799\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=brownie799&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=brownie799\&layout=compact\&theme=tokyonight\&hide_border=true)" />
 
-\<br/>\<br/>
+\<br/>
 
-\<img src="[https://streak-stats.demolab.com?user=brownie799&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=brownie799\&theme=tokyonight\&hide_border=true)"/>
+\<img src="[https://streak-stats.demolab.com?user=brownie799&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=brownie799\&theme=tokyonight\&hide_border=true)" />
 
 \</div>
 
 ---
 
-## ✦ Certifications & Workshops
+## 🎯 Current Interests
 
-- Deloitte Australia – Data Analytics Job Simulation (Forage)
-- Robotics Workshop – IIT Madras
-- Strategic Communications & Strategic Planning – Cranes Varsity
-- Ethical Hacking Workshop – Nikistian Media
-- Python Programming – Sudharsanam IT Academy (A+ Grade)
-- Python Workshop – AI Academia
-- IoT Workshop – Sriram Engineering College
-- IEEE ICT Mega Quiz
-
----
-
-## ✦ Currently Exploring
-
-- Advanced Machine Learning & Deep Learning
+- Advanced Machine Learning and Model Optimization
 - Generative AI and Large Language Models
-- Retrieval-Augmented Generation
-- AI Agents and intelligent automation
-- Model optimization and MLOps
-- Scalable backend applications
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Workflow Automation
+- Backend Engineering and API Development
+- MLOps and Production-oriented AI Systems
 
 ---
 
-## ✦ Let's Connect
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, AI enthusiasts, recruiters, and professionals working on innovative technology.
 
 \<div align="center">
 
-**Open to connecting, collaborating, and exploring opportunities in AI, Machine Learning and Data Science.**
+\<a href="[https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6](https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6)"> \<img src="[https://img.shields.io/badge/LinkedIn-Shree%20Durga%20Kesavan-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Shree%20Durga%20Kesavan-0A66C2?style=for-the-badge\&logo=linkedin)"/> \</a>
 
-\<br/>
-
-\<a href="mailto\:sridurgakesavan79\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
-
-\<a href="[https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6](https://www.linkedin.com/in/shree-durga-kesavan-84a5952a6)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="[https://github.com/brownie799](https://github.com/brownie799)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+\<a href="[https://github.com/brownie799](https://github.com/brownie799)"> \<img src="[https://img.shields.io/badge/GitHub-brownie799-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-brownie799-181717?style=for-the-badge\&logo=github)"/> \</a>
 
 \<br/>\<br/>
 
-### ✨ Learn. Build. Innovate. Repeat.
+### 💡 Learn. Build. Innovate. Repeat.
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:090E1A&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,50:312E81,100:090E1A\&height=120\&section=footer)" width="100%"/>
+*Thank you for visiting my GitHub profile!*
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,12,20\&height=110\&section=footer)" width="100%"/>
 
 \</div>
